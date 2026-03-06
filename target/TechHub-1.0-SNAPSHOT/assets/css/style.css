@@ -1,0 +1,72 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+.h3.mb-3 {
+    color: red;
+}
+
+/* 2. CẤU HÌNH BANNER (Đã sửa lỗi thiếu dấu chấm) */
+.hero-header {
+    /* --- CẤU HÌNH ĐỂ ẢNH VỪA KHÍT --- */
+    width: 100%;  /* Chiều ngang full màn hình */
+
+    /* QUAN TRỌNG: Dòng này ép ảnh dãn ra vừa khít khung, không bị dư, không bị cắt */
+    background-size: 100% 100%;
+
+    background-repeat: no-repeat;
+
+    /* Vị trí: Đẩy lên -90px nếu bạn vẫn muốn giấu cái menu giả trong ảnh */
+    /* Nếu muốn hiện full ảnh gốc thì đổi thành: center top */
+
+
+    position: relative;
+    margin: 0;
+    padding: 0;
+    background-color: #333; /* Màu nền dự phòng */
+}
+
+/* 3. NAVBAR TRONG SUỐT */
+.navbar-transparent {
+    background-color: transparent !important;
+    box-shadow: none !important;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    padding-top: 1.5rem;
+}
+
+/* Màu chữ Menu */
+.navbar-transparent .nav-link {
+    color: #ffffff !important;
+    font-weight: 500;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+}
+
+.navbar-transparent .nav-link:hover {
+    color: #ffc107 !important;
+}
+
+.navbar-transparent .navbar-brand {
+    color: #ffffff !important;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+}
+
+.product-card {
+    transition: all 0.3s ease; /* Tạo độ mượt khi di chuyển */
+    border: 1px solid #dee2e6; /* Viền mờ mặc định */
+}
+
+/* Trạng thái khi Rê chuột vào (Hover) */
+.product-card:hover {
+    transform: translateY(-10px); /* Bay lên cao hơn chút */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important; /* Đổ bóng đậm hơn */
+    border-color: #0d6efd; /* Đổi viền thành màu xanh chủ đạo */
+    cursor: pointer;
+}
+
+
